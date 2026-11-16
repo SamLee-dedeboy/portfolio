@@ -5,6 +5,8 @@
   import COEQWAL from "./COEQWAL.svelte";
 
   const notes: Record<string, string> = {
+    agenticDashboards:
+      "Visual analytics systems have traditionally been fixed at design time: the designer decides which methods, views and coordinations exist, and the expert works within them. Coding agents are already loosening that, as experts increasingly run analyses through natural-language instructions and let an agent assemble the views. In this viewpoint paper we name the pattern we see emerging from these practices, the agentic dashboard: a persistent workspace where an agent decides on methods, views and their coordination at runtime, within a decision space the designer defines. We draw out what the pattern implies for the designer, whose role shifts from engineering an interface to specifying what an agent may decide, and offer criteria for judging whether such a dashboard behaves well, so that experts keep the awareness and judgment the analysis depends on.",
     ambiguity:
       "A chart can support more than one reasonable takeaway, and some of them contradict what its author meant — but finding that out means testing with real audiences, which is slow and hard to scale. We ask whether persona-conditioned vision language models can serve as a first pass: have them read a chart the way different kinds of people would, compare what they conclude, and summarize the disagreement as an ambiguity profile the author can inspect. The profiles are a diagnostic rather than a prediction of real readers — a way to treat the range of plausible interpretations as something to design for.",
     vibeGuide: "As coding agents take over more implementation, developers risk losing the project understanding they need to question changes and remain responsible for the result. We built Vibe-GUIDE around a live, manipulable graph so people can follow how a project evolves and keep oversight grounded in the software itself.",
@@ -84,6 +86,14 @@
   <h2 class="section-header">Publications</h2>
   <div class="flex flex-col gap-y-4">
     <div class="year-divider">2026</div>
+    <ResearchProjectEntry
+      teaser_path="AgenticDashboards.webp"
+      title="Agentic Dashboards: A New Design Paradigm for Visual Analytics"
+      note={notes.agenticDashboards}
+      authors={["Sam Yu-Te Lee", "Yun-Hsin Kuo", "Kwan-Liu Ma"]}
+      publication="Preprint, Nov 2026"
+      links={[["PDF", "https://arxiv.org/abs/2611.16245"]]}
+    />
     <ResearchProjectEntry
       teaser_path="AmbiguityVLM.webp"
       title="Detecting and Understanding Ambiguity in Visualizations with Role-Playing Vision Language Model Interpretations"
