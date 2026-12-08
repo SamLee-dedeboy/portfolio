@@ -66,7 +66,7 @@
       <EducationEntry
         school="PhD in Computer Science, University of California, Davis"
         address="Davis, California, USA"
-        time_period="April 2023 &#8212 Current"
+        time_period="April 2023 &#8212 Dec 2026"
       ></EducationEntry>
       <EducationEntry
         school="Master's in Computer Science, University of California, Davis"

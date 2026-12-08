@@ -84,17 +84,23 @@
     </div>
     <div class="max-w-[40rem] flex flex-wrap shrink gap-y-1 gap-x-1">
       <div>
-        I am a PhD candidate at the CS department of University of California,
-        Davis, and a member of the
-        <a target="_blank" href="https://vidi.cs.ucdavis.edu"> VIDI Lab</a>,
+        I will soon be joining Microsoft (Redmond) as an Applied Scientist. I
+        recently received my PhD in Computer Science from the University of
+        California, Davis, where I was a member of the
+        <a target="_blank" href="https://vidi.cs.ucdavis.edu/">VIDI Lab</a>,
         advised by
-        <a target="_blank" href="https://web.cs.ucdavis.edu/~ma/">
-          Prof. Kwan-Liu Ma</a
-        >. I am interested in Visual Text Analytics and Human-AI Interaction.
+        <a target="_blank" href="https://web.cs.ucdavis.edu/~ma/"
+          >Prof. Kwan-Liu Ma</a
+        >. My PhD work was in Visual Text Analytics and Human-AI Interaction:
+        visual tools that help people make use of large document collections
+        with AI.
+        <br />
+        More recently, I study how people work with AI agents that write code,
+        build charts, and run analyses on their behalf.
         <span class="font-semibold italic"
-          >More specifically, I design visual tools that help people make use of
-          large amounts of text data, use AI appropriately, and know when AI
-          fails.
+          >I design interfaces that harness the best of agents while keeping
+          people in charge: monitoring their progress, controlling their
+          direction, and exercising human judgment along the way.
         </span>
         <br />
         The best way to reach me is through email:
@@ -143,6 +149,16 @@
             <!-- (Currently working as a UX Research Intern at Microsoft. Welcome to
             Connect!) -->
             <p>Recent News:</p>
+            <p class="ml-2">
+              <span class="text-sm" style="color: var(--text-3)">
+                [Dec 2026]
+              </span>
+              I graduated with my
+              <strong>PhD in Computer Science</strong>
+              from UC Davis, and will soon be joining
+              <strong> Microsoft </strong>
+              (Redmond) as an Applied Scientist!
+            </p>
             <div class="ml-2">
               <p>
                 <span class="text-sm" style="color: var(--text-3)">
@@ -197,9 +213,9 @@
               <span class="text-sm" style="color: var(--text-3)">
                 [Jun 2026]
               </span>
-              I will be joining
+              I joined
               <strong> Microsoft </strong>
-              (Redmond) this summer as an Applied Science Intern, working with
+              (Redmond) for the summer as an Applied Science Intern, working with
               <a target="_blank" href="https://www.linkedin.com/in/aferng"
                 >Alice Ferng</a
               >!

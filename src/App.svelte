@@ -26,10 +26,11 @@
 
   <!-- Add SEO-friendly content with target keywords -->
   <section class="sr-only">
-    <h2>Sam Yu-Te Lee - Visualization Researcher at UC Davis</h2>
+    <h2>Sam Yu-Te Lee - Visualization Researcher, PhD from UC Davis</h2>
     <p>
-      Portfolio of Sam Yu-Te Lee (sam yute lee), PhD student and researcher at
-      University of California, Davis (UC Davis, UCD). Specializing in Visual
+      Portfolio of Sam Yu-Te Lee (sam yute lee), visualization researcher with
+      a PhD in Computer Science from University of California, Davis (UC Davis,
+      UCD) and incoming Applied Scientist at Microsoft. Specializing in Visual
       Text Analytics, Human-Computer Interaction (HCI), Human-AI Interaction,
       and Agentic systems.
     </p>
