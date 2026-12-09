@@ -7,7 +7,7 @@
   imageAlt="Just Transitions in the Delta"
   title="Just Transition in the Delta"
   description="A cross-campus research team Investigating adaptation strategies in the Sacramento-San Joaquin Delta under conditions of drought, salinity and sea-level rise"
-  link="https://delta-just-transitions-ucdavis.hub.arcgis.com/"
+  link="https://samlee-dedeboy.github.io/JT_reboot/"
   linkText="Page"
 >
   <div
