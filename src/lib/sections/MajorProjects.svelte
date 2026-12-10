@@ -322,7 +322,7 @@
       <!-- <div class="other-project">
         <div class="flex gap-x-2">
           <a
-            href="https://samlee-dedeboy.github.io/JT_reboot/"
+            href="https://just-transitions-delta.ucdavis.edu/"
             target="_blank"
           >
             <img
